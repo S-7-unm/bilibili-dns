@@ -1,6 +1,6 @@
 # B 站媒体 CDN 线路清单（自动生成，请勿手改）
 # 上游 realzza/bilibili-accelerator v0.5.1
-# 更新时间 2026-12-09T02:42:21.978Z
+# 更新时间 2026-12-10T06:55:15.427Z
 # 用法：Loon 配置里 [Remote Rule] 添加本文件地址，策略填 PROXY
 DOMAIN-SUFFIX,bilivideo.com
 DOMAIN-SUFFIX,bilivideo.cn
