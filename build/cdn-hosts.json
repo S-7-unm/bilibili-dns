@@ -2,9 +2,9 @@
   "schema": 1,
   "upstream": {
     "repo": "realzza/bilibili-accelerator",
-    "version": "0.5.1"
+    "version": "0.5.2"
   },
-  "updatedAt": "2026-12-29T22:43:59.905Z",
+  "updatedAt": "2026-12-30T22:48:24.129Z",
   "mediaHosts": [
     "proxy-tf-all-ws.bilivideo.com",
     "upos-bstar-mirrorakam.akamaized.net",
